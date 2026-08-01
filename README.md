@@ -1,6 +1,6 @@
 # 🖐️ WaveOS / GESTURE.IO
 **Computer Control by Human Gesture · Deep Learning Project**
-
+<a href=https://gesture-io.vercel.app/>Gesture.io</a>
 <p align="center">
   <em>Attention — your screen will be treated by gesture very soon. No mouse. No keyboard. Just you.</em>
 </p>
@@ -77,7 +77,6 @@ Built by a passionate group of engineers and researchers from Unitedworld Instit
   *(Architected the full gesture pipeline and LSTM sliding-window architecture)*
 - **Yug Patel** - Data Engineer, Model Trainer & Frontend Engineer 
   *(Dataset collection, hyperparameter tuning, and frontend pipelines)*
-- **Arya Shah** - ML Researcher & Computer Vision 
   *(Led research, benchmarking CNN/LSTM approaches, and real-time optimization)*
 
 ---
