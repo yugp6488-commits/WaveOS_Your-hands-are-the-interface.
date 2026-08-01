@@ -1,6 +1,6 @@
 # 🖐️ WaveOS / GESTURE.IO
-**Computer Control by Human Gesture · Deep Learning Project**
-<a href=https://gesture-io.vercel.app/>Gesture.io</a><br>
+**Computer Control by Human Gesture · Deep Learning Project**</br>
+<a href=https://gesture-io.vercel.app/>Gesture.io</a></br>
 <p align="center">
   <em>Attention — your screen will be treated by gesture very soon. No mouse. No keyboard. Just you.</em>
 </p>
