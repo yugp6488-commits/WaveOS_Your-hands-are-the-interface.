@@ -61,7 +61,7 @@ def capture_loop(state: AppState):
         if movement > 0.1:
             sequence.append(prediction_kp)
          
-            motion_label, motion_conf = predict_motion_pose(sequence, MOTION_ACTIONS) # onnx
+            motion_label, motion_conf = predict_motion_pose(sequence, MOTION_ACTIONS) 
         else:
             sequence.append(prediction_kp)
       
