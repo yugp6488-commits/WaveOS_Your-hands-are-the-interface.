@@ -184,7 +184,6 @@ class GestureControlApp(ctk.CTk):
         )
         self.status_label.grid(row=0, column=1, padx=20, sticky="e")
  
-        # Toggle button
         self.toggle_btn = ctk.CTkButton(
             header,
             text="START",
