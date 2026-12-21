@@ -139,7 +139,6 @@ def predict(action_model, static_model, MOTION_ACTIONS, STATIC_ACTIONS):
     cap.release()
     cv2.destroyAllWindows()
 
-# a, b, c = pipeline()
 
 
 action_model = load_model('models/action_model.keras')
