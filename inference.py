@@ -1,4 +1,4 @@
-# src/inference.py — only what's needed for prediction
+
 from src.utils.landmark_utils import hand_landmarker, detect_landmarks, draw_hand_landmark_on_frame
 from src.utils.keypoint_utils import extract_keypoints
 from src.detection.action_detect import predict_motion_pose
