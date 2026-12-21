@@ -1,12 +1,12 @@
 import sys
 import os
 
-# Get the directory where the exe/script is located
+
 if getattr(sys, 'frozen', False):
-    # Running as PyInstaller exe
+
     BASE_DIR = os.path.dirname(sys.executable)
 else:
-    # Running as normal Python script
+
     BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
 
