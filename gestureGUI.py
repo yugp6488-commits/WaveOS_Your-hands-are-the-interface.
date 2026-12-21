@@ -236,13 +236,13 @@ class GestureControlApp(ctk.CTk):
         sidebar.grid_columnconfigure(0, weight=1)
         sidebar.grid_rowconfigure(4, weight=1)
  
-        # Active Profile Card
+    
         self._card_profile(sidebar, row=0)
  
-        # Static Prediction Card
+
         self._card_prediction(sidebar, "STATIC GESTURE", "static", row=1)
  
-        # Motion Prediction Card
+        
         self._card_prediction(sidebar, "MOTION GESTURE", "motion", row=2)
  
         # Last Command
