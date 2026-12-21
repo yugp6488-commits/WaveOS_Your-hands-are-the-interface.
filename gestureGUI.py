@@ -60,11 +60,11 @@ def capture_loop(state: AppState):
 
         if movement > 0.1:
             sequence.append(prediction_kp)
-            # motion_label, motion_conf = predict_motion_pose(sequence, action_model, MOTION_ACTIONS)# tensorflow
+         
             motion_label, motion_conf = predict_motion_pose(sequence, MOTION_ACTIONS) # onnx
         else:
             sequence.append(prediction_kp)
-            # static_label, static_conf = predict_static_pose(prediction_kp, static_model, STATIC_ACTIONS) # tensorflow
+      
             static_label, static_conf = predict_static_pose(prediction_kp, STATIC_ACTIONS) # onnx
 
         prev_kp = prediction_kp
