@@ -140,7 +140,6 @@ def predict(action_model, static_model, MOTION_ACTIONS, STATIC_ACTIONS):
     cv2.destroyAllWindows()
 
 
-
 action_model = load_model('models/action_model.keras')
 static_model = load_model('models/STATIC_model_t2.keras')
 
