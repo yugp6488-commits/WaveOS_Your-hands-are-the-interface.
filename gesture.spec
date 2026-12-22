@@ -12,7 +12,7 @@ a = Analysis(
     ],
     hiddenimports=[
         'mediapipe.tasks.c',
-        'mediapipe.tasks.python.core.mediapipe_c_bindings',
+        'mediapipe.tasks.python.core.mediapipe_c_bindings   
         'mediapipe.tasks.python.vision',
     ],
     runtime_hooks=['mediapipe_hook.py'],
