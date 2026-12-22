@@ -5,7 +5,7 @@
   <em>Attention — your screen will be treated by gesture very soon. No mouse. No keyboard. Just you.</em>
 </p>
 
----
+---  
 
 ## 📖 Overview
 **Gesture.IO (WaveOS)** is a real-time gesture-based computer control system built on deep learning. It replaces physical peripherals with human intent, allowing users to control their operating system naturally using hand gestures. 
