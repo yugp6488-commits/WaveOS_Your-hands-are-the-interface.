@@ -8,7 +8,7 @@ def train_action_NN(X_Train,
                     Y_Train, 
                     epochs,
                     callback:list,
-                    actions):
+                    actions):  
     model = Sequential()
     model.add(LSTM(64, return_sequences=True, input_shape = (30, 126)))
     model.add(LSTM(128, return_sequences=True))
