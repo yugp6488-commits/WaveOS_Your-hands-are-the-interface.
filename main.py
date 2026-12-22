@@ -10,7 +10,7 @@ else:
     BASE_DIR = os.path.dirname(os.path.abspath(__file__))  
 
 
-from src.collections.action_collect import action_collection_pipeline
+from src.collections.action_collect import action_collection_pipeline   
 from src.collections.static_collect import static_collection_pipeline
 from sklearn.model_selection import train_test_split
 
