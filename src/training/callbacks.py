@@ -11,7 +11,7 @@ def save_best_model(path:str):
 def early_stop():
 
     return EarlyStopping(
-        monitor='categorical_accuracy',
+        monitor='categorical_accuracy  
         patience=50,
         restore_best_weights=True
     )
