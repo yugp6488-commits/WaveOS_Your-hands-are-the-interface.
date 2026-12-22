@@ -1,5 +1,5 @@
 a = Analysis(
-    ['app.py'],  # ← changed from gestureGUI.py
+    ['app.py'],  
     pathex=[],
     binaries=[
         (r'C:\Projects\Copmuter control by Human Gesture\.venv\Lib\site-packages\mediapipe\tasks\c\libmediapipe.dll',
