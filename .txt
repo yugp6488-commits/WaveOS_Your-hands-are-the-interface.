@@ -9,7 +9,7 @@ GestureControl/
 │       ├── swipe_left/
 │       ├── swipe_right/
 │       └── circle/
-├── models/
+├── models/  
 │   ├── static_model.keras
 │   └── motion_model.keras
 ├── src/
